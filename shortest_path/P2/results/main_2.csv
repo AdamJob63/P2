@@ -1,0 +1,3 @@
+TestRun,HeapType,GraphNodes,GraphEdges,ExecutionTime(μs),Throughput(queries/sec),SuccessRate(%),TotalNodesExplored,AvgNodesPerQuery,Speedup
+Run1,Binary Heap,6,9,10.67,1874502.1,50.0,64,3,1.0
+Run1,Fibonacci Heap,6,9,6.11,3274715.9,50.0,64,3,1.75

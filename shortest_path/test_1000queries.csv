@@ -1,0 +1,4 @@
+Heap,Runs,Queries,AvgTime_ms,StdDev_ms,MinTime_ms,MaxTime_ms,Throughput_qps,Memory_KB
+Binary Heap,5,1000,764.40,14.06,745.00,783.00,1308.2,0.0
+Pairing Heap,5,1000,9.60,7.33,0.00,17.00,104166.7,0.0
+Fibonacci Heap,5,1000,0.80,0.45,0.00,1.00,1250000.0,0.0
